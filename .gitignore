@@ -1,0 +1,10 @@
+/target
+/aur
+*.log
+.DS_Store
+*.json
+/AppDir
+/dist
+/.cache/
+/betterbird
+/betterbird-*.linux-*.tar.*
